@@ -1,0 +1,1223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar Container */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    padding: 15px 50px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    /* Nice modern glass effect */
+}
+
+/* Logo Styling */
+.nav-logo {
+    height: 55px;
+    /* Bigger and consistent */
+    width: auto;
+    border-radius: 80px;
+    /* Slight round for premium feel */
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.nav-logo:hover {
+    transform: scale(1.1);
+}
+
+.logo-link img{
+    display: block;
+    border-radius: 25px;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 100%;
+    height: 3px;
+    background: #B8860B;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Hamburger to X */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Nav Links */
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #D4AF37;
+    font-weight: 500;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #B8860B;
+}
+
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('../img/dennyimg2.jpg') center/cover no-repeat fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    /* This pushes everything to the bottom */
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding-bottom: 100px;
+    /* Extra space from very bottom */
+    position: relative;
+}
+
+.hero-content {
+    max-width: 90%;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content p {
+    font-size: 26px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+
+.cta-btn {
+    background-color: #B8860B;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.cta-btn:hover {
+    background-color: white;
+    transform: translateY(-5px);
+    color: #B8860B;
+}
+
+
+.section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #D4AF37;
+    margin-bottom: 30px;
+}
+
+/* About Section */
+.about-section {
+    padding: 120px 0;
+    background: #fffdf7;
+    /* Soft cream background – matches cake theme */
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text {
+    text-align: left;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #B8860B;
+    /* Deep gold */
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.about-text h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background: #D4AF37;
+    /* Golden line under heading */
+    display: block;
+    margin-top: 15px;
+}
+
+.lead-text {
+    font-size: 22px;
+    color: #0f584b;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.about-text p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #B8860B;
+    margin-top: 30px;
+}
+
+.signature span {
+    font-size: 20px;
+    color: #666;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s;
+}
+
+.about-image img:hover {
+    transform: scale(1.03);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h2::after {
+        margin: 15px auto;
+    }
+
+    .about-image {
+        order: +1;
+        /* Image appears above text on mobile */
+        margin-bottom: 40px;
+    }
+
+    .about-text h2 {
+        font-size: 40px;
+    }
+
+    .lead-text {
+        font-size: 20px;
+    }
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+/* .whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 30px;
+    right: 30px;
+    background: #25d366;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float img {
+    width: 35px;
+} */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+        width: 415px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.98);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: left 0.4s ease;
+        gap: 30px;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-links a {
+        font-size: 28px;
+    }
+
+    .nav-logo {
+        height: 45px;
+    }
+
+
+    .hero-content h1 {
+        font-size: 50px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+    }
+}
+
+.menu-section {
+    padding: 120px 0;
+    background: #fffdf7;
+}
+
+.menu-intro {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.tab-btn {
+    padding: 15px 30px;
+    background: white;
+    border: 2px solid #D4AF37;
+    color: #B8860B;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    background: #D4AF37;
+    color: white;
+}
+
+.menu-tab {
+    display: none;
+}
+
+.menu-tab.active {
+    display: block;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.menu-item {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 20px;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.menu-item h3 {
+    font-size: 24px;
+    color: #B8860B;
+    margin: 20px 0 10px;
+}
+
+.menu-item p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.menu-btn {
+    display: inline-block;
+    background: #D4AF37;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-btn:hover {
+    background: #B8860B;
+}
+
+.map-container {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
+.map-container iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+.training-section {
+    padding: 120px 0;
+    background: linear-gradient(to bottom, #f8e8c0, #fffdf7);
+    text-align: center;
+}
+
+.training-intro {
+    font-size: 20px;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.training-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.training-card {
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.training-card:hover {
+    transform: translateY(-15px);
+}
+
+.training-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.card-caption {
+    padding: 20px;
+    background: white;
+    font-size: 18px;
+    color: #B8860B;
+    font-weight: 500;
+}
+
+.training-cta {
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.training-cta h3 {
+    font-size: 32px;
+    color: #B8860B;
+    margin-bottom: 20px;
+}
+
+.training-cta p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.cta-btn.large {
+    padding: 18px 50px;
+    font-size: 22px;
+}
+
+.instructor-section {
+    padding: 120px 0;
+    background: #fffdf7;
+    text-align: center;
+}
+
+.instructor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 60px;
+    margin: 60px 0;
+}
+
+.instructor-card {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.instructor-card:hover {
+    transform: translateY(-15px);
+}
+
+.instructor-img {
+    width: 100%;
+    height: 600px;               /* Tall for dramatic effect */
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: white;
+    padding: 60px 30px 40px;
+    text-align: center;
+}
+
+.card-overlay h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.card-overlay p {
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.instructor-cta {
+    margin-top: 40px;
+}
+
+.instructor-cta p {
+    font-size: 22px;
+    color: #B8860B;
+    margin-bottom: 30px;
+}
+
+.cta-btn.large {
+    padding: 20px 50px;
+    font-size: 22px;
+}
+
+.contact-section {
+    /* padding: 120px 0; */
+    background: #fffdf7;
+    text-align: center;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.1);
+    text-align: left;
+    height: fit-content;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.contact-item i {
+    font-size: 28px;
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.15);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-item div strong {
+    font-size: 20px;
+    color: #B8860B;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-item a {
+    color: #D4AF37;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.map-container {
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    height: 450px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-info {
+        text-align: center;
+    }
+    
+    .contact-item {
+        justify-content: center;
+    }
+    
+    .map-container {
+        height: 350px;
+    }
+}
+
+.footer {
+    background: linear-gradient(to top, #0f584b, #1a6b5a);
+    color: white;
+    padding: 80px 0 40px;
+    margin-top: 100px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    text-align: left;
+}
+
+.footer-brand h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.footer-links h4,
+.footer-contact h4,
+.footer-social h4 {
+    font-size: 22px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 2.2;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #D4AF37;
+}
+
+.footer-contact p {
+    font-size: 16px;
+    line-height: 2;
+    color: #eee;
+}
+
+.footer-contact i {
+    color: #D4AF37;
+    margin-right: 10px;
+}
+
+.footer-contact a {
+    color: #D4AF37;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    
+    gap: 20px;
+}
+
+.social-icons a {
+    font-size: 28px;
+    color: #eee;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #D4AF37;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .footer-grid {
+        text-align: center;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+.gallery-grid figure {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-grid figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+.gallery-grid img:hover + figcaption {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   ========================================================================== */
+
+/* Large laptops / small desktops */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .hero-content h1 {
+    font-size: 4.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1.5rem;
+  }
+
+  .about-content {
+    gap: 40px;
+  }
+
+  .instructor-img {
+    height: 520px;
+  }
+}
+
+/* Tablets & smaller laptops */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .hero {
+    height: 80vh;
+    background-attachment: scroll; /* better mobile performance */
+  }
+
+  .hero-content h1 {
+    font-size: 3.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .section h2 {
+    font-size: 2.8rem;
+  }
+
+  .menu-tabs {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .tab-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+
+  .instructor-img {
+    height: 480px;
+  }
+
+  .card-overlay {
+    padding: 50px 30px 35px;
+  }
+}
+
+/* Mobile landscape / big phones */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 20px;
+    backdrop-filter: blur(8px);
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: left 0.4s ease;
+    gap: 40px;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links a {
+    font-size: 2rem;
+  }
+
+  .nav-logo {
+    height: 48px;
+  }
+
+  .hero {
+    height: 70vh;
+    padding-bottom: 60px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1.25rem;
+    br {
+      display: none;
+    }
+  }
+
+  .cta-btn {
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    min-width: 220px;
+  }
+
+  .about-content,
+  .contact-content,
+  .instructor-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-text,
+  .contact-info,
+  .footer-brand,
+  .footer-links,
+  .footer-contact,
+  .footer-social {
+    text-align: center !important;
+  }
+
+  .about-image img {
+    max-height: 400px;
+  }
+
+  .menu-grid,
+  .gallery-grid,
+  .training-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-item img,
+  .gallery-grid img {
+    height: 240px;
+  }
+
+  .training-card img {
+    height: 280px;
+  }
+
+  .instructor-img {
+    height: 400px;
+  }
+
+  .map-container {
+    height: 320px;
+  }
+
+  .whatsapp-float {
+    width: 58px;
+    height: 58px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
+
+/* Small phones (iPhone SE, Galaxy small etc) */
+@media (max-width: 480px) {
+    .navbar{
+        width: 380px;
+    }
+  .hero {
+    height: 65vh;
+  }
+
+  .hero-content h1 {
+    font-size: 2.6rem;
+    line-height: 1.1;
+  }
+
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section h2 {
+    font-size: 2.2rem;
+  }
+
+  .cta-btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+    width: 90%;
+    max-width: 280px;
+  }
+
+  .menu-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tab-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+  }
+
+  .menu-item img {
+    height: 200px;
+  }
+
+  .gallery-grid img {
+    height: 220px;
+  }
+
+  .training-card img {
+    height: 240px;
+  }
+
+  .instructor-img {
+    height: 340px;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .map-container {
+    height: 280px;
+  }
+}
+
+
+/* ───────────────────────────────────────────────
+   RESPONSIVE ADJUSTMENTS FOR WHATSAPP FLOAT BUTTON
+   ─────────────────────────────────────────────── */
+
+/* Tablets & smaller laptops */
+@media (max-width: 992px) {
+    .whatsapp-float {
+        width: 58px;
+        height: 58px;
+        bottom: 22px;
+        right: 22px;
+    }
+    
+    .whatsapp-float img {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+/* Phones (most common mobile sizes) */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 56px;
+        height: 56px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .whatsapp-float img {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+/* Very small phones (iPhone SE, Galaxy small, etc) */
+@media (max-width: 480px) {
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 16px;
+        right: 16px;
+    }
+    
+    .whatsapp-float img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Extra safety: prevent any overflow/scroll issues */
+@media (max-width: 380px) {
+    .whatsapp-float {
+        width: 48px;
+        height: 48px;
+        bottom: 14px;
+        right: 14px;
+    }
+    
+    .whatsapp-float img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Make sure it never causes horizontal scroll */
+body {
+    overflow-x: hidden;
+}
+
+/* Floating WhatsApp Button - STABLE VERSION */
+.whatsapp-float {
+    position: fixed !important;           /* !important helps against specificity wars */
+    bottom: 25px;
+    right: 25px;
+    width: 64px;
+    height: 64px;
+    background: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 9999 !important;             /* Very high z-index to stay on top */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, bottom 0.3s ease;
+    pointer-events: auto;                 /* Ensures it's always clickable */
+}
+
+.whatsapp-float img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+    transform: scale(1.12);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Prevent any layout shift when virtual keyboard appears */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        bottom: env(safe-area-inset-bottom, 25px); /* iOS safe area support */
+        right: 20px;
+        width: 58px;
+        height: 58px;
+    }
+    
+    .whatsapp-float img {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        bottom: calc(env(safe-area-inset-bottom, 16px) + 16px);
+        right: 16px;
+        width: 54px;
+        height: 54px;
+    }
+    
+    .whatsapp-float img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Extra safety: make sure body doesn't fight fixed positioning */
+html, body {
+    overflow-x: hidden;
+    position: relative; /* Helps fixed elements behave better */
+    min-height: 100%;
+}
