@@ -396,3 +396,18 @@ body {
             </div>
         </div>
     </section>
+
+
+
+
+i want you to work on the responsiveness of all this phones please
+
+    samsung Galaxy A51/71
+    iphone 14 pro max
+    iphone 12 pro
+    iphone xr
+    iphone 11
+    ipad mini
+    ipad air
+    pixel 7
+

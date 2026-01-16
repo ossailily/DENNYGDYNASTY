@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', serif ;
     color: #333;
     line-height: 1.6;
 }
@@ -48,7 +48,7 @@ body {
     transform: scale(1.1);
 }
 
-.logo-link img{
+.logo-link img {
     display: block;
     border-radius: 25px;
 }
@@ -297,29 +297,6 @@ body {
     z-index: 2;
 }
 
-/* .whatsapp-float {
-    position: fixed;
-    width: 60px;
-    height: 60px;
-    bottom: 30px;
-    right: 30px;
-    background: #25d366;
-    border-radius: 50%;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.3s;
-}
-
-.whatsapp-float:hover {
-    transform: scale(1.1);
-}
-
-.whatsapp-float img {
-    width: 35px;
-} */
 
 @media (max-width: 768px) {
     .navbar {
@@ -359,6 +336,7 @@ body {
 
 
     .hero-content h1 {
+        margin-top: 30px;
         font-size: 50px;
     }
 
@@ -461,9 +439,10 @@ body {
     width: 100%;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     margin-top: 40px;
 }
+
 .map-container iframe {
     width: 100%;
     height: 450px;
@@ -519,7 +498,7 @@ body {
     background: white;
     padding: 50px;
     border-radius: 30px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
     max-width: 800px;
     margin: 0 auto;
 }
@@ -568,7 +547,8 @@ body {
 
 .instructor-img {
     width: 100%;
-    height: 600px;               /* Tall for dramatic effect */
+    height: 600px;
+    /* Tall for dramatic effect */
     object-fit: cover;
     object-position: center;
     display: block;
@@ -579,7 +559,7 @@ body {
     bottom: 0;
     left: 0;
     right: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
     color: white;
     padding: 60px 30px 40px;
     text-align: center;
@@ -678,7 +658,7 @@ body {
 .map-container {
     border-radius: 25px;
     overflow: hidden;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
     height: 450px;
 }
 
@@ -693,15 +673,15 @@ body {
     .contact-content {
         grid-template-columns: 1fr;
     }
-    
+
     .contact-info {
         text-align: center;
     }
-    
+
     .contact-item {
         justify-content: center;
     }
-    
+
     .map-container {
         height: 350px;
     }
@@ -786,7 +766,7 @@ body {
 
 .social-icons {
     display: flex;
-    
+
     gap: 20px;
 }
 
@@ -805,6 +785,7 @@ body {
     .footer-grid {
         text-align: center;
     }
+
     .social-icons {
         justify-content: center;
     }
@@ -829,7 +810,7 @@ body {
     transition: opacity 0.3s;
 }
 
-.gallery-grid img:hover + figcaption {
+.gallery-grid img:hover+figcaption {
     opacity: 1;
 }
 
@@ -839,385 +820,554 @@ body {
 
 /* Large laptops / small desktops */
 @media (max-width: 1200px) {
-  .container {
-    max-width: 960px;
-  }
+    .container {
+        max-width: 960px;
+    }
 
-  .hero-content h1 {
-    font-size: 4.5rem;
-  }
+    .hero-content h1 {
+        font-size: 4.5rem;
+    }
 
-  .hero-content p {
-    font-size: 1.5rem;
-  }
+    .hero-content p {
+        font-size: 1.5rem;
+    }
 
-  .about-content {
-    gap: 40px;
-  }
+    .about-content {
+        gap: 40px;
+    }
 
-  .instructor-img {
-    height: 520px;
-  }
+    .instructor-img {
+        height: 520px;
+    }
 }
 
 /* Tablets & smaller laptops */
 @media (max-width: 992px) {
-  .navbar {
-    padding: 15px 30px;
-  }
-
-  .hero {
-    height: 80vh;
-    background-attachment: scroll; /* better mobile performance */
-  }
-
-  .hero-content h1 {
-    font-size: 3.8rem;
-  }
-
-  .hero-content p {
-    font-size: 1.4rem;
-    line-height: 1.4;
-  }
-
-  .section {
-    padding: 80px 0;
-  }
-
-  .section h2 {
-    font-size: 2.8rem;
-  }
-
-  .menu-tabs {
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  .tab-btn {
-    padding: 12px 24px;
-    font-size: 1rem;
-  }
-
-  .instructor-img {
-    height: 480px;
-  }
-
-  .card-overlay {
-    padding: 50px 30px 35px;
-  }
-}
-
-/* Mobile landscape / big phones */
-@media (max-width: 768px) {
-  .navbar {
-    padding: 12px 20px;
-    backdrop-filter: blur(8px);
-  }
-
-  .hamburger {
-    display: flex;
-  }
-
-  .nav-links {
-    position: fixed;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100vh;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    transition: left 0.4s ease;
-    gap: 40px;
-  }
-
-  .nav-links.active {
-    left: 0;
-  }
-
-  .nav-links a {
-    font-size: 2rem;
-  }
-
-  .nav-logo {
-    height: 48px;
-  }
-
-  .hero {
-    height: 70vh;
-    padding-bottom: 60px;
-  }
-
-  .hero-content h1 {
-    font-size: 3.2rem;
-  }
-
-  .hero-content p {
-    font-size: 1.25rem;
-    br {
-      display: none;
+    .navbar {
+        padding: 15px 30px;
     }
-  }
 
-  .cta-btn {
-    padding: 14px 32px;
-    font-size: 1.1rem;
-    min-width: 220px;
-  }
-
-  .about-content,
-  .contact-content,
-  .instructor-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-text,
-  .contact-info,
-  .footer-brand,
-  .footer-links,
-  .footer-contact,
-  .footer-social {
-    text-align: center !important;
-  }
-
-  .about-image img {
-    max-height: 400px;
-  }
-
-  .menu-grid,
-  .gallery-grid,
-  .training-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .menu-item img,
-  .gallery-grid img {
-    height: 240px;
-  }
-
-  .training-card img {
-    height: 280px;
-  }
-
-  .instructor-img {
-    height: 400px;
-  }
-
-  .map-container {
-    height: 320px;
-  }
-
-  .whatsapp-float {
-    width: 58px;
-    height: 58px;
-    bottom: 20px;
-    right: 20px;
-  }
-}
-
-/* Small phones (iPhone SE, Galaxy small etc) */
-@media (max-width: 480px) {
-    .navbar{
-        width: 380px;
+    .hero {
+        height: 80vh;
+        background-attachment: scroll;
+        /* better mobile performance */
     }
-  .hero {
-    height: 65vh;
-  }
 
-  .hero-content h1 {
-    font-size: 2.6rem;
-    line-height: 1.1;
-  }
+    .hero-content h1 {
+        font-size: 3.8rem;
+    }
 
-  .hero-content p {
-    font-size: 1.1rem;
-  }
+    .hero-content p {
+        font-size: 1.4rem;
+        line-height: 1.4;
+    }
 
-  .section {
-    padding: 50px 0;
-  }
+    .section {
+        padding: 80px 0;
+    }
 
-  .section h2 {
-    font-size: 2.2rem;
-  }
+    .section h2 {
+        font-size: 2.8rem;
+    }
 
-  .cta-btn {
-    padding: 12px 28px;
-    font-size: 1rem;
-    width: 90%;
-    max-width: 280px;
-  }
+    .menu-tabs {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
 
-  .menu-tabs {
-    flex-direction: column;
-    align-items: stretch;
-  }
+    .tab-btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
 
-  .tab-btn {
-    width: 100%;
-    padding: 14px;
-    font-size: 1.1rem;
-  }
+    .instructor-img {
+        height: 480px;
+    }
 
-  .menu-item img {
-    height: 200px;
-  }
+    }
 
-  .gallery-grid img {
-    height: 220px;
-  }
+    /* Mobile landscape / big phones */
+    @media (max-width: 768px) {
+        .navbar {
+            padding: 12px 20px;
+            width: 100% !important;
+            backdrop-filter: blur(8px);
+        }
 
-  .training-card img {
-    height: 240px;
-  }
+        .hamburger {
+            display: flex;
+        }
 
-  .instructor-img {
-    height: 340px;
-  }
+        .nav-links {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: left 0.4s ease;
+            gap: 40px;
+        }
 
-  .contact-item {
-    flex-direction: column;
-    gap: 12px;
-  }
+        .nav-links.active {
+            left: 0;
+        }
 
-  .map-container {
-    height: 280px;
-  }
-}
+        .nav-links a {
+            font-size: 2rem;
+        }
+
+        .nav-logo {
+            height: 48px;
+        }
+
+        .hero {
+            height: 70vh;
+            padding-bottom: 60px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+
+            br {
+                display: none;
+            }
+        }
+
+        .cta-btn {
+            padding: 14px 32px;
+            font-size: 1.1rem;
+            min-width: 220px;
+        }
+
+        .about-content,
+        .contact-content,
+        .instructor-grid,
+        .footer-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .about-text,
+        .contact-info,
+        .footer-brand,
+        .footer-links,
+        .footer-contact,
+        .footer-social {
+            text-align: center !important;
+        }
+
+        .about-image img {
+            max-height: 400px;
+        }
+
+        .menu-grid,
+        .gallery-grid,
+        .training-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .menu-item img,
+        .gallery-grid img {
+            height: 240px;
+        }
+
+        .training-card img {
+            height: 280px;
+        }
+
+        .instructor-img {
+            height: 400px;
+        }
+
+        .map-container {
+            height: 320px;
+        }
+
+        .whatsapp-float {
+            width: 58px;
+            height: 58px;
+            bottom: 20px;
+            right: 20px;
+        }
+    }
+
+    
+    /* Small phones (iPhone SE, Galaxy small etc) */
+    @media (max-width: 480px) {
+        .navbar {
+            width: 385px;
+        }
+
+        .hero {
+            height: 65vh;
+        }
+
+        .hero-content h1 {
+            font-size: 2.6rem;
+            line-height: 1.1;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+        }
+
+        .section {
+            padding: 50px 0;
+        }
+
+        .section h2 {
+            font-size: 2.2rem;
+        }
+
+        .cta-btn {
+            padding: 12px 28px;
+            font-size: 1rem;
+            width: 90%;
+            max-width: 280px;
+        }
+
+        .menu-tabs {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-btn {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+        }
+
+        .menu-item img {
+            height: 200px;
+        }
+
+        .gallery-grid img {
+            height: 220px;
+        }
+
+        .training-card img {
+            height: 240px;
+        }
+
+        .instructor-img {
+            height: 340px;
+        }
+
+        .contact-item {
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .map-container {
+            height: 280px;
+        }
+    }
 
 
-/* ───────────────────────────────────────────────
+    /* ───────────────────────────────────────────────
    RESPONSIVE ADJUSTMENTS FOR WHATSAPP FLOAT BUTTON
    ─────────────────────────────────────────────── */
 
-/* Tablets & smaller laptops */
-@media (max-width: 992px) {
-    .whatsapp-float {
-        width: 58px;
-        height: 58px;
-        bottom: 22px;
-        right: 22px;
+    /* Tablets & smaller laptops */
+    @media (max-width: 992px) {
+        .whatsapp-float {
+            width: 58px;
+            height: 58px;
+            bottom: 22px;
+            right: 22px;
+        }
+
+        .whatsapp-float img {
+            width: 36px;
+            height: 36px;
+        }
+    }
+
+  
+    /* Phones (most common mobile sizes) */
+    @media (max-width: 768px) {
+        .whatsapp-float {
+            width: 56px;
+            height: 56px;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .whatsapp-float img {
+            width: 34px;
+            height: 34px;
+        }
+    }
+
+    /* Very small phones (iPhone SE, Galaxy small, etc) */
+    @media (max-width: 480px) {
+        .whatsapp-float {
+            width: 52px;
+            height: 52px;
+            bottom: 16px;
+            right: 16px;
+        }
+
+        .whatsapp-float img {
+            width: 32px;
+            height: 32px;
+        }
+
+         .card-overlay h3{
+            font-size: 26px;
+            margin-top: 10px;
+        }
+         .card-overlay p{
+            font-size: 15px;
+            margin-top: 10px;
+        }
     }
     
-    .whatsapp-float img {
-        width: 36px;
-        height: 36px;
-    }
-}
 
-/* Phones (most common mobile sizes) */
-@media (max-width: 768px) {
+    /* Floating WhatsApp Button - STABLE VERSION */
     .whatsapp-float {
-        width: 56px;
-        height: 56px;
-        bottom: 20px;
-        right: 20px;
+        position: fixed !important;
+        /* !important helps against specificity wars */
+        bottom: 25px;
+        right: 25px;
+        width: 64px;
+        height: 64px;
+        background: #25D366;
+        border-radius: 50%;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        z-index: 9999 !important;
+        /* Very high z-index to stay on top */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.3s ease, bottom 0.3s ease;
+        pointer-events: auto;
+        /* Ensures it's always clickable */
+    }
+
+    .whatsapp-float img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+    }
+
+    .whatsapp-float:hover,
+    .whatsapp-float:focus {
+        transform: scale(1.12);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Prevent any layout shift when virtual keyboard appears */
+    @media (max-width: 768px) {
+        .whatsapp-float {
+            bottom: env(safe-area-inset-bottom, 25px);
+            /* iOS safe area support */
+            right: 20px;
+            width: 58px;
+            height: 58px;
+        }
+
+        .whatsapp-float img {
+            width: 36px;
+            height: 36px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .whatsapp-float {
+            bottom: calc(env(safe-area-inset-bottom, 16px) + 16px);
+            right: 16px;
+            width: 54px;
+            height: 54px;
+        }
+
+        .whatsapp-float img {
+            width: 32px;
+            height: 32px;
+        }
     }
     
-    .whatsapp-float img {
-        width: 34px;
-        height: 34px;
-    }
-}
+    /* ===============================
+   RESPONSIVE FIXES (NON-DESTRUCTIVE)
+   =============================== */
 
-/* Very small phones (iPhone SE, Galaxy small, etc) */
-@media (max-width: 480px) {
-    .whatsapp-float {
-        width: 52px;
-        height: 52px;
-        bottom: 16px;
-        right: 16px;
-    }
-    
-    .whatsapp-float img {
-        width: 32px;
-        height: 32px;
-    }
-}
-
-/* Extra safety: prevent any overflow/scroll issues */
-@media (max-width: 380px) {
-    .whatsapp-float {
-        width: 48px;
-        height: 48px;
-        bottom: 14px;
-        right: 14px;
-    }
-    
-    .whatsapp-float img {
-        width: 30px;
-        height: 30px;
-    }
-}
-
-/* Make sure it never causes horizontal scroll */
-body {
-    overflow-x: hidden;
-}
-
-/* Floating WhatsApp Button - STABLE VERSION */
-.whatsapp-float {
-    position: fixed !important;           /* !important helps against specificity wars */
-    bottom: 25px;
-    right: 25px;
-    width: 64px;
-    height: 64px;
-    background: #25D366;
-    border-radius: 50%;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-    z-index: 9999 !important;             /* Very high z-index to stay on top */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.3s ease, bottom 0.3s ease;
-    pointer-events: auto;                 /* Ensures it's always clickable */
-}
-
-.whatsapp-float img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
-}
-
-.whatsapp-float:hover,
-.whatsapp-float:focus {
-    transform: scale(1.12);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-}
-
-/* Prevent any layout shift when virtual keyboard appears */
-@media (max-width: 768px) {
-    .whatsapp-float {
-        bottom: env(safe-area-inset-bottom, 25px); /* iOS safe area support */
-        right: 20px;
-        width: 58px;
-        height: 58px;
-    }
-    
-    .whatsapp-float img {
-        width: 36px;
-        height: 36px;
-    }
-}
-
-@media (max-width: 480px) {
-    .whatsapp-float {
-        bottom: calc(env(safe-area-inset-bottom, 16px) + 16px);
-        right: 16px;
-        width: 54px;
-        height: 54px;
-    }
-    
-    .whatsapp-float img {
-        width: 32px;
-        height: 32px;
-    }
-}
-
-/* Extra safety: make sure body doesn't fight fixed positioning */
+/* Prevent horizontal overflow */
 html, body {
     overflow-x: hidden;
-    position: relative; /* Helps fixed elements behave better */
-    min-height: 100%;
+}
+
+/* Make images & iframes responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+/* Containers */
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* ===============================
+   NAVBAR (MOBILE)
+   =============================== */
+@media (max-width: 991px) {
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: #fff;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        transform: translateX(-100%);
+        transition: 0.3s ease;
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+/* ===============================
+   HERO SECTION
+   =============================== */
+@media (max-width: 768px) {
+    .hero {
+        padding: 120px 15px 80px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+/* ===============================
+   ABOUT SECTION
+   =============================== */
+@media (max-width: 991px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-image img {
+        max-width: 90%;
+        margin: auto;
+    }
+}
+
+/* ===============================
+   MENU SECTION
+   =============================== */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-item img {
+        height: auto;
+    }
+}
+
+/* ===============================
+   GALLERY
+   =============================== */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===============================
+   TRAINING & INSTRUCTOR
+   =============================== */
+@media (max-width: 991px) {
+    .training-grid,
+    .instructor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .training-cta,
+    .instructor-cta {
+        text-align: center;
+        padding: 30px 15px;
+    }
+}
+
+/* ===============================
+   CONTACT SECTION
+   =============================== */
+@media (max-width: 991px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+@media (max-width: 991px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .footer-grid ul {
+        padding-left: 0;
+    }
+}
+
+/* ===============================
+   WHATSAPP FLOAT
+   =============================== */
+@media (max-width: 480px) {
+    .whatsapp-float {
+        width: 55px;
+        height: 55px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .whatsapp-float img {
+        width: 30px;
+    }
 }
